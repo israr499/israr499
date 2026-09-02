@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=israr499&label=Profile%20views&color=0e75b6&style=flat" alt="israr499" /> </p>
 
-- 🌱Actively developing knowledge of CI/CD, cloud platforms, automation, containerization, and infrastructure management.,**
+- 🌱Actively developing knowledge of CI/CD, cloud platforms, automation, containerization, and infrastructure management.
 
 - 📫 How to reach me **israrayub7733@gmail.com**
 
