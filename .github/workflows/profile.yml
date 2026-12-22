@@ -1,0 +1,36 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    paths: ['resume.pdf', '.github/**']
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    if: github.ref_name == github.event.repository.default_branch
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: israr499
+          outputs: |
+            assets/snake.svg?color_snake=%23888888&color_dots=%23dddddd,%23bbbbbb,%23999999,%23555555,%23111111
+      - run: python3 .github/refresh.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh public GitHub activity"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}

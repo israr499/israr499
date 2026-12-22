@@ -1,24 +1,20 @@
-README
-
 ![Israr Ayub — Full Stack Developer | Cloud & DevOps](assets/banner.svg)
 
-Portfolio · LinkedIn · Email · Instagram
+[Portfolio](https://israrayub.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/israr-ayub-72b12527b/) · [Email](mailto:israrayub7733@gmail.com) · [Instagram](https://instagram.com/israrr7)
 
 <!-- resume -->
-
-![Download résumé](https://img.shields.io/badge/Download_R%C3%A9sum%C3%A9-222222?style=flat-square)
-
+[![Download résumé](https://img.shields.io/badge/Download_R%C3%A9sum%C3%A9-222222?style=flat-square)](https://github.com/israr499/israr499/raw/HEAD/resume.pdf)
 <!-- /resume -->
 
-Open to work and freelance projects · Contact me
+**Open to work and freelance projects** · [Contact me](mailto:israrayub7733@gmail.com)
 
-About me
+## About me
 
-I’m Israr Ayub, a full stack developer and final-year Software Engineering student at Bahria University in Karachi. I build web applications with ASP.NET Core and mobile apps with Flutter. My DevOps work includes automating tests, packaging applications with Docker and deploying them on AWS and Azure.
+I’m Israr Ayub, a full stack developer and final-year Software Engineering student at Bahria University in Karachi. I build web applications with **ASP.NET Core** and mobile apps with **Flutter**. My DevOps work includes automating tests, packaging applications with Docker and deploying them on AWS and Azure.
 
-I’m currently studying cloud security. Outside of software, I play football.
+I’m currently studying **cloud security**. Outside of software, I play football.
 
-Technology stack
+## Technology stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,py,flask,java,html,css,js,bootstrap,react,flutter,dart&amp;perline=6" alt="C#, .NET, Python, Flask, Java, HTML, CSS, JavaScript, Bootstrap, React, Flutter, Dart" width="350" /><br/>
@@ -28,7 +24,7 @@ Technology stack
 
 My .NET stack also includes ASP.NET Core MVC, Web API, Entity Framework Core and SQL Server.
 
-Featured projects
+## Featured projects
 
 <table>
 <tr>
@@ -75,24 +71,23 @@ Featured projects
 </tr>
 </table>
 
-Experience
+## Experience
 
-DevOps Intern · Eiferone   |   Jan – Mar 2026
+**DevOps Intern · Eiferone** &nbsp; | &nbsp; Jan – Mar 2026  
 I built GitHub Actions pipelines for testing, Docker builds and Trivy scans. I deployed containers to AWS ECS Fargate and used CloudWatch to investigate runtime issues.
 
 ![Eiferone deployment workflow from GitHub through testing, Docker builds, Trivy scans and Amazon ECR to ECS Fargate](assets/pipeline.svg)
 
-DevOps Intern · Cloudlem Pvt Ltd   |   Nov 2025 – Jan 2026
+**DevOps Intern · Cloudlem Pvt Ltd** &nbsp; | &nbsp; Nov 2025 – Jan 2026  
 I helped configure CI/CD pipelines, automate deployments and monitor cloud applications.
 
-GitHub activity
+## GitHub activity
+
 
 <!-- activity -->
-
-Browse my repositories
-
+[Browse my repositories](https://github.com/israr499?tab=repositories)
 <!-- /activity -->
 
-Get in touch · Visit my portfolio
+[Get in touch](mailto:israrayub7733@gmail.com) · [Visit my portfolio](https://israrayub.vercel.app/)
 
 ![Profile views](https://komarev.com/ghpvc/?username=israr499&label=Profile%20views&color=333333&style=flat-square)
