@@ -17,7 +17,15 @@
 <p align="center"><img src="assets/mono/experience.svg" width="100%" alt="DevOps internships at Eiferone (Jan–Mar 2026) and Cloudlem (Nov 2025–Jan 2026). GitHub Actions, Docker, Trivy, ECR and AWS ECS Fargate." /></p>
 
 <!-- activity -->
-![GitHub dashboard](assets/mono/dashboard.svg)
+![Public repositories, stars, contributions, streak and language breakdown](assets/mono/dashboard.svg)
+
+![Cumulative GitHub contributions for the last 28 days](assets/mono/trend.svg)
+
+![Recently pushed](assets/mono/recent.svg)
+
+<a href="https://github.com/israr499/SignalFlow"><img src="assets/mono/push-1.svg" width="32%" alt="SignalFlow · JavaScript · 2026-12-21" /></a> <a href="https://github.com/israr499/student-management"><img src="assets/mono/push-2.svg" width="32%" alt="student-management · Python · 2026-12-11" /></a> <a href="https://github.com/israr499/devops-cicd-aws"><img src="assets/mono/push-3.svg" width="32%" alt="devops-cicd-aws · HCL · 2026-07-03" /></a>
+
+![52-week contribution calendar with animated snake](assets/mono/heatmap.svg)
 <!-- /activity -->
 
 <p align="center"><a href="mailto:israrayub7733@gmail.com"><img src="assets/mono/closing.svg" width="100%" alt="Open to work and freelance projects. Email israrayub7733@gmail.com" /></a></p>
