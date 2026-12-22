@@ -87,12 +87,13 @@ I helped configure CI/CD pipelines, automate deployments and monitor cloud appli
 <!-- activity -->
 ![Public repositories, stars, contributions, streak and language breakdown](assets/dashboard.svg)
 
-![Weekly GitHub contributions over 12 weeks](assets/activity.svg)
+![Cumulative GitHub contributions for the last 28 days](assets/trend.svg)
 
-**Recently pushed**  
-[SignalFlow](https://github.com/israr499/SignalFlow) · [student-management](https://github.com/israr499/student-management) · [devops-cicd-aws](https://github.com/israr499/devops-cicd-aws)
+### Recently pushed
 
-![Animated contribution snake](assets/snake.svg)
+<a href="https://github.com/israr499/SignalFlow"><img width="32%" src="assets/push-1.svg" alt="SignalFlow · JavaScript · 2026-12-21" /></a> <a href="https://github.com/israr499/student-management"><img width="32%" src="assets/push-2.svg" alt="student-management · Python · 2026-12-11" /></a> <a href="https://github.com/israr499/devops-cicd-aws"><img width="32%" src="assets/push-3.svg" alt="devops-cicd-aws · HCL · 2026-07-03" /></a>
+
+![52-week contribution calendar with animated snake](assets/heatmap.svg)
 <!-- /activity -->
 
 [![Contact me](assets/contact.svg)](mailto:israrayub7733@gmail.com?subject=Project%20enquiry) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/israr-ayub-72b12527b/) [![Portfolio](assets/portfolio.svg)](https://israrayub.vercel.app/)
