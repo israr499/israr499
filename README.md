@@ -85,9 +85,14 @@ I helped configure CI/CD pipelines, automate deployments and monitor cloud appli
 
 
 <!-- activity -->
-![GitHub stats and top languages](assets/dashboard.svg)
+![Public repositories, stars, contributions, streak and language breakdown](assets/dashboard.svg)
 
-[Browse my repositories](https://github.com/israr499?tab=repositories)
+![Weekly GitHub contributions over 12 weeks](assets/activity.svg)
+
+**Recently pushed**  
+[SignalFlow](https://github.com/israr499/SignalFlow) · [student-management](https://github.com/israr499/student-management) · [devops-cicd-aws](https://github.com/israr499/devops-cicd-aws)
+
+![Animated contribution snake](assets/snake.svg)
 <!-- /activity -->
 
 [![Contact me](assets/contact.svg)](mailto:israrayub7733@gmail.com?subject=Project%20enquiry) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/israr-ayub-72b12527b/) [![Portfolio](assets/portfolio.svg)](https://israrayub.vercel.app/)
