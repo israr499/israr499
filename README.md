@@ -85,7 +85,17 @@ I helped configure CI/CD pipelines, automate deployments and monitor cloud appli
 
 
 <!-- activity -->
-[Browse my repositories](https://github.com/israr499?tab=repositories)
+**25** public original repositories · **1** stars · **68** contributions in the past year · **2** consecutive active days
+
+![Daily contribution counts for the last 12 weeks](assets/activity.svg)
+
+**Top languages by code size**  
+Jupyter Notebook 60% · HTML 12% · C# 8% · Dart 6% · Python 6%
+
+**Recently pushed**  
+[SignalFlow](https://github.com/israr499/SignalFlow) · [student-management](https://github.com/israr499/student-management) · [devops-cicd-aws](https://github.com/israr499/devops-cicd-aws)
+
+![Animated contribution snake](assets/snake.svg)
 <!-- /activity -->
 
 [Get in touch](mailto:israrayub7733@gmail.com) · [Visit my portfolio](https://israrayub.vercel.app/)
