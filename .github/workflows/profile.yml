@@ -16,12 +16,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: Platane/snk/svg-only@v3
-        continue-on-error: true
-        with:
-          github_user_name: israr499
-          outputs: |
-            assets/snake.svg?color_snake=%235eead4&color_dots=%23202937,%23314f58,%23358582,%234acebb,%2388f7df
       - run: python3 .github/refresh.py
         env:
           GH_TOKEN: ${{ github.token }}

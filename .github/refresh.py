@@ -1,4 +1,4 @@
-from visuals import dashboard, graph
+from visuals import dashboard, graph, calendar, recent_cards
 from collections import Counter
 from pathlib import Path
 import json, subprocess
@@ -6,7 +6,7 @@ import json, subprocess
 query = """query {
  user(login:"israr499") {
   repositories(first:100, privacy:PUBLIC, ownerAffiliations:[OWNER], isFork:false, orderBy:{field:PUSHED_AT,direction:DESC}){
-   totalCount nodes {name url stargazerCount isArchived languages(first:20,orderBy:{field:SIZE,direction:DESC}) { edges {size node{name}} }}
+   totalCount nodes {name url pushedAt primaryLanguage{name} stargazerCount isArchived languages(first:20,orderBy:{field:SIZE,direction:DESC}) { edges {size node{name}} }}
   }
   contributionsCollection { contributionCalendar {weeks {contributionDays {date contributionCount}}}}
  }
@@ -28,15 +28,17 @@ def update(u):
     stamp=days[-1]['date']
     dashboard([repos['totalCount'],sum(r['stargazerCount'] for r in rows),sum(counts),streak],languages,stamp)
     graph(counts,stamp)
-    recent=[f'[{r["name"]}]({r["url"]})' for r in rows if not r['isArchived'] and r['name'].lower()!='israr499'][:3]
+    calendar(days)
+    recent=recent_cards([r for r in rows if not r['isArchived'] and r['name'].lower()!='israr499'])
     block=f"""![Public repositories, stars, contributions, streak and language breakdown](assets/dashboard.svg)
 
-![Weekly GitHub contributions over 12 weeks](assets/activity.svg)
+![Cumulative GitHub contributions for the last 28 days](assets/trend.svg)
 
-**Recently pushed**  
-{' · '.join(recent)}"""
-    if Path('assets/snake.svg').exists():
-        block+='\n\n![Animated contribution snake](assets/snake.svg)'
+### Recently pushed
+
+{recent}
+
+![52-week contribution calendar with animated snake](assets/heatmap.svg)"""
     page=Path('README.md')
     text=page.read_text()
     resume='[![Download résumé](assets/resume.svg)](https://github.com/israr499/israr499/raw/HEAD/resume.pdf)' if Path('resume.pdf').is_file() else ''
