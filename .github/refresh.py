@@ -1,3 +1,4 @@
+from visuals import dashboard, graph
 from collections import Counter
 from pathlib import Path
 import json, subprocess
@@ -24,19 +25,13 @@ def update(u):
     for n in reversed(counts if counts[-1] else counts[:-1]):
         if not n: break
         streak+=1
-    last=counts[-84:]
-    peak=max(1,max(last))
-    bars=''.join(f'<rect x="{20+i*12}" y="{135-93*n/peak:.2f}" width="8" height="{1+93*n/peak:.2f}" rx="2" fill="{"#eeeeee" if n else "#666666"}"/>' for i,n in enumerate(last))
-    Path('assets/activity.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1048 156"><rect width="1048" height="156" rx="12" fill="#101010"/><text x="20" y="28" fill="#ddd" font-family="monospace" font-size="18">DAILY CONTRIBUTIONS   /   12 WEEKS   /   THROUGH {days[-1]["date"]}</text>{bars}</svg>')
-    totals=sum(languages.values())
-    langs=' · '.join(f'{name} {size/totals:.0%}' for name,size in languages.most_common(5) if size)
+    stamp=days[-1]['date']
+    dashboard([repos['totalCount'],sum(r['stargazerCount'] for r in rows),sum(counts),streak],languages,stamp)
+    graph(counts,stamp)
     recent=[f'[{r["name"]}]({r["url"]})' for r in rows if not r['isArchived'] and r['name'].lower()!='israr499'][:3]
-    block=f"""**{repos['totalCount']}** public original repositories · **{sum(r['stargazerCount'] for r in rows)}** stars · **{sum(counts)}** contributions in the past year · **{streak}** consecutive active days
+    block=f"""![Public repositories, stars, contributions, streak and language breakdown](assets/dashboard.svg)
 
-![Daily contribution counts for the last 12 weeks](assets/activity.svg)
-
-**Top languages by code size**  
-{langs or 'No language data yet'}
+![Weekly GitHub contributions over 12 weeks](assets/activity.svg)
 
 **Recently pushed**  
 {' · '.join(recent)}"""
@@ -44,7 +39,7 @@ def update(u):
         block+='\n\n![Animated contribution snake](assets/snake.svg)'
     page=Path('README.md')
     text=page.read_text()
-    resume='[![Download résumé](https://img.shields.io/badge/Download_R%C3%A9sum%C3%A9-222222?style=flat-square)](https://github.com/israr499/israr499/raw/HEAD/resume.pdf)' if Path('resume.pdf').is_file() else ''
+    resume='[![Download résumé](assets/resume.svg)](https://github.com/israr499/israr499/raw/HEAD/resume.pdf)' if Path('resume.pdf').is_file() else ''
     for key,value in [('activity',block),('resume',resume)]:
         start,end=f'<!-- {key} -->',f'<!-- /{key} -->'
         assert text.count(start)==text.count(end)==1
