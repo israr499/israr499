@@ -30,22 +30,20 @@ def update(u):
     graph(counts,stamp)
     calendar(days)
     recent=recent_cards([r for r in rows if not r['isArchived'] and r['name'].lower()!='israr499'])
-    block=f"""![Public repositories, stars, contributions, streak and language breakdown](assets/dashboard.svg)
+    block=f"""![Public repositories, stars, contributions, streak and language breakdown](assets/mono/dashboard.svg)
 
-![Cumulative GitHub contributions for the last 28 days](assets/trend.svg)
+![Cumulative GitHub contributions for the last 28 days](assets/mono/trend.svg)
 
-### Recently pushed
+![Recently pushed](assets/mono/recent.svg)
 
 {recent}
 
-![52-week contribution calendar with animated snake](assets/heatmap.svg)"""
+![52-week contribution calendar with animated snake](assets/mono/heatmap.svg)"""
     page=Path('README.md')
     text=page.read_text()
-    resume='[![Download résumé](assets/resume.svg)](https://github.com/israr499/israr499/raw/HEAD/resume.pdf)' if Path('resume.pdf').is_file() else ''
-    for key,value in [('activity',block),('resume',resume)]:
-        start,end=f'<!-- {key} -->',f'<!-- /{key} -->'
-        assert text.count(start)==text.count(end)==1
-        text=text.split(start)[0]+start+'\n'+value+'\n'+end+text.split(end)[1]
+    start,end='<!-- activity -->','<!-- /activity -->'
+    assert text.count(start)==text.count(end)==1
+    text=text.split(start)[0]+start+'\n'+block+'\n'+end+text.split(end)[1]
     page.write_text(text)
 
 if __name__=='__main__':
