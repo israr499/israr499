@@ -1,23 +1,98 @@
-<h1 align="center">Hi 👋, I'm Israr Ayub</h1>
-<h3 align="center">Software Engineering student at Bahria University,eager to solve real-world problems through clean, efficient code.</h3>
+README
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=israr499&label=Profile%20views&color=0e75b6&style=flat" alt="israr499" /> </p>
+![Israr Ayub — Full Stack Developer | Cloud & DevOps](assets/banner.svg)
 
-- 🌱Actively developing knowledge of CI/CD, cloud platforms, automation, containerization, and infrastructure management.
+Portfolio · LinkedIn · Email · Instagram
 
-- 📫 How to reach me **israrayub7733@gmail.com**
+<!-- resume -->
 
-- ⚡ Fun fact **I play football**
+![Download résumé](https://img.shields.io/badge/Download_R%C3%A9sum%C3%A9-222222?style=flat-square)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/israr-ayub-72b12527b/" target="_blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Israr Ayub" height="30" width="40" />
-</a>
-<a href="https://instagram.com/israrr7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="isarr7" height="30" width="40" /></a>
+<!-- /resume -->
+
+Open to work and freelance projects · Contact me
+
+About me
+
+I’m Israr Ayub, a full stack developer and final-year Software Engineering student at Bahria University in Karachi. I build web applications with ASP.NET Core and mobile apps with Flutter. My DevOps work includes automating tests, packaging applications with Docker and deploying them on AWS and Azure.
+
+I’m currently studying cloud security. Outside of software, I play football.
+
+Technology stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,flask,java,html,css,js,bootstrap,react,flutter,dart&amp;perline=6" alt="C#, .NET, Python, Flask, Java, HTML, CSS, JavaScript, Bootstrap, React, Flutter, Dart" width="350" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,docker,githubactions,terraform,ansible,azure,aws,vercel,linux,figma&amp;perline=6" alt="MySQL, SQLite, Firebase, Docker, GitHub Actions, Terraform, Ansible, Azure, AWS, Vercel, Linux, Figma" width="350" /><br/>
+  <img src="https://skillicons.dev/icons?i=kubernetes,jenkins,prometheus,grafana,postgres,mongodb" alt="Kubernetes, Jenkins, Prometheus, Grafana, PostgreSQL, MongoDB" width="350" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+My .NET stack also includes ASP.NET Core MVC, Web API, Entity Framework Core and SQL Server.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=israr499&show_icons=true&locale=en" alt="israr499" /></p>
+Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Kubernetes Multi-Tenant Platform</h3>
+<p>I isolated teams on Amazon EKS with namespaces, access controls and resource quotas. Jenkins builds images and Argo CD deploys them.</p>
+<p><img alt="EKS" src="https://img.shields.io/badge/EKS-303030?style=flat-square" /> <img alt="Terraform" src="https://img.shields.io/badge/Terraform-303030?style=flat-square" /> <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-303030?style=flat-square" /> <img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-303030?style=flat-square" /></p>
+<a href="resume.pdf#page=1">Project details in résumé ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>AWS CI/CD Pipeline</h3>
+<p>I provisioned ECS Fargate and RDS with Terraform. Each push to main triggers tests, image scans and a zero-downtime deployment.</p>
+<p><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-303030?style=flat-square" /> <img alt="ECS Fargate" src="https://img.shields.io/badge/ECS%20Fargate-303030?style=flat-square" /> <img alt="Terraform" src="https://img.shields.io/badge/Terraform-303030?style=flat-square" /></p>
+<a href="resume.pdf#page=1">Project details in résumé ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>MentoraX.NET</h3>
+<p>I deployed six ASP.NET Core services on Azure App Service behind an Ocelot gateway, with Azure SQL for shared data.</p>
+<p><img alt="C#" src="https://img.shields.io/badge/C%23-303030?style=flat-square" /> <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-303030?style=flat-square" /> <img alt="Azure" src="https://img.shields.io/badge/Azure-303030?style=flat-square" /></p>
+<a href="https://github.com/israr499/mentorax.net">View repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>BuildFlow · MERN Platform</h3>
+<p>As DevOps lead, I deployed the frontend to Vercel and the API to Render. I also automated report generation and meeting summaries.</p>
+<p><img alt="MERN" src="https://img.shields.io/badge/MERN-303030?style=flat-square" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-303030?style=flat-square" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-303030?style=flat-square" /> <img alt="Render" src="https://img.shields.io/badge/Render-303030?style=flat-square" /></p>
+<a href="resume.pdf#page=2">Project details in résumé ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>MentoraX Mobile</h3>
+<p>Students can find tutors, book available time slots and rate sessions. Tutors manage their profiles and schedules.</p>
+<p><img alt="Flutter" src="https://img.shields.io/badge/Flutter-303030?style=flat-square" /> <img alt="Dart" src="https://img.shields.io/badge/Dart-303030?style=flat-square" /> <img alt="Firestore" src="https://img.shields.io/badge/Firestore-303030?style=flat-square" /></p>
+<a href="https://github.com/israr499/mentorax">View repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>SignalFlow</h3>
+<p>Compare how three numerical methods divide green time between traffic flows, then replay the simulation.</p>
+<p><img alt="Python" src="https://img.shields.io/badge/Python-303030?style=flat-square" /> <img alt="Flask" src="https://img.shields.io/badge/Flask-303030?style=flat-square" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-303030?style=flat-square" /></p>
+<a href="https://github.com/israr499/SignalFlow">View repository ↗</a>
+</td>
+</tr>
+</table>
+
+Experience
+
+DevOps Intern · Eiferone   |   Jan – Mar 2026
+I built GitHub Actions pipelines for testing, Docker builds and Trivy scans. I deployed containers to AWS ECS Fargate and used CloudWatch to investigate runtime issues.
+
+![Eiferone deployment workflow from GitHub through testing, Docker builds, Trivy scans and Amazon ECR to ECS Fargate](assets/pipeline.svg)
+
+DevOps Intern · Cloudlem Pvt Ltd   |   Nov 2025 – Jan 2026
+I helped configure CI/CD pipelines, automate deployments and monitor cloud applications.
+
+GitHub activity
+
+<!-- activity -->
+
+Browse my repositories
+
+<!-- /activity -->
+
+Get in touch · Visit my portfolio
+
+![Profile views](https://komarev.com/ghpvc/?username=israr499&label=Profile%20views&color=333333&style=flat-square)
